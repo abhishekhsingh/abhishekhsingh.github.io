@@ -1,7 +1,7 @@
 {
   "pypi": {
-    "last_month": 785,
-    "last_week": 45,
+    "last_month": 818,
+    "last_week": 52,
     "package": "mcp-halflist"
   },
   "releases": {
@@ -14,5 +14,5 @@
       "tag": "v1.1.2"
     }
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
 }
